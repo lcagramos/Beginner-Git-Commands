@@ -11,4 +11,5 @@ Learning Git can feel overwhelming when dealing with terminal commands and team 
 3. Use the conflict resolution steps when Git flags conflicting changes.
 
 **Essential Git Commands:**
+
 <img width="817" height="438" alt="image" src="https://github.com/user-attachments/assets/1813b75f-4cbd-4d96-87f5-4642e3877af9" />
