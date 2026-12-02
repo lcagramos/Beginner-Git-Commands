@@ -13,3 +13,9 @@ Learning Git can feel overwhelming when dealing with terminal commands and team 
 **Essential Git Commands:**
 
 <img width="817" height="438" alt="image" src="https://github.com/user-attachments/assets/1813b75f-4cbd-4d96-87f5-4642e3877af9" />
+
+**Git Best Practices**
+1. Commit early and often: Make small, logical commits rather than one massive commit at the end of the day
+2. Write clear commit messages: Start with an imperative verb (e.g. "Add README setup template" instead of "added stuff")
+3. Never work directly on main branch: Always create a feature branch (git checkout -b [branch name]) before writing code
+4. Pull before you push: Run "git pull origin main" on your branch to stay up to date with fellow collaborator's merged work
