@@ -13,3 +13,18 @@ Learning Git can feel overwhelming when dealing with terminal commands and team 
 **Essential Git Commands:**
 
 <img width="817" height="438" alt="image" src="https://github.com/user-attachments/assets/1813b75f-4cbd-4d96-87f5-4642e3877af9" />
+
+"Helpful Learning Resources"
+
+1 Hour Beginner Walkthrough on YouTube https://www.google.com/url?sa=i&source=web&rct=j&url=https://www.youtube.com/watch?v%3Dh2a3Kw-I_Ec&ved=2ahUKEwj459X13rOYAxWbluEIHaznDDYQy_kOegoIAggACAEIGxAF&opi=89978449&cd&psig=AOvVaw3zpM4mZ49H13HK-x4w7NRA&ust=1796267202892000
+
+Gaming through challenges on Git
+https://www.google.com/url?sa=i&source=web&rct=j&url=https://ohmygit.org/&ved=2ahUKEwj459X13rOYAxWbluEIHaznDDYQy_kOegoIAggACAEIDBAL&opi=89978449&cd&psig=AOvVaw3zpM4mZ49H13HK-x4w7NRA&ust=1796267202892000
+
+Go through a free course through GitHub Skills-
+https://www.google.com/url?sa=i&source=web&rct=j&url=https://skills.github.com/&ved=2ahUKEwj459X13rOYAxWbluEIHaznDDYQy_kOegoIAggACAEIDBAS&opi=89978449&cd&psig=AOvVaw3zpM4mZ49H13HK-x4w7NRA&ust=1796267202892000
+
+Use a Browser based visual sandbox
+https://www.google.com/url?sa=i&source=web&rct=j&url=https://learngitbranching.js.org/&ved=2ahUKEwj459X13rOYAxWbluEIHaznDDYQy_kOegoIAggACAEIDBAF&opi=89978449&cd&psig=AOvVaw3zpM4mZ49H13HK-x4w7NRA&ust=1796267202892000
+
+
