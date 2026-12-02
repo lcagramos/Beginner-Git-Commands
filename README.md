@@ -27,9 +27,11 @@ https://www.google.com/url?sa=i&source=web&rct=j&url=https://skills.github.com/&
 Use a Browser based visual sandbox
 https://www.google.com/url?sa=i&source=web&rct=j&url=https://learngitbranching.js.org/&ved=2ahUKEwj459X13rOYAxWbluEIHaznDDYQy_kOegoIAggACAEIDBAF&opi=89978449&cd&psig=AOvVaw3zpM4mZ49H13HK-x4w7NRA&ust=1796267202892000
 
-
 **Git Best Practices**
 1. Commit early and often: Make small, logical commits rather than one massive commit at the end of the day
 2. Write clear commit messages: Start with an imperative verb (e.g. "Add README setup template" instead of "added stuff")
 3. Never work directly on main branch: Always create a feature branch (git checkout -b [branch name]) before writing code
 4. Pull before you push: Run "git pull origin main" on your branch to stay up to date with fellow collaborator's merged work
+
+Reflection
+Yes I experienced conflicts, one step that helped me avoid merge conflicts was using githubs suggestion to prevent merge conflicts. My code improved the final result by introducing resources and tips to help new people get into Git and GitHub. The challenging part of the collaboration for Git and GitHub was the merging of the two branches that caused a conflict error.
